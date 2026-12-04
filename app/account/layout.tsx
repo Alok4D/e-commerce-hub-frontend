@@ -2,7 +2,7 @@ import React from "react";
 import { AnnouncementBar } from "../(landing)/_components/AnnouncementBar";
 import { StoreHeader } from "../(landing)/_components/StoreHeader";
 import { CategoryNav } from "../(landing)/_components/CategoryNav";
-import { StoreFooter } from "../(landing)/_components/StoreFooter";
+import { StoreFooter } from "../(landing)/_components/Footer";
 import { CartDrawer } from "../(landing)/_components/CartDrawer";
 import { CustomerAccountNav } from "./_components/CustomerAccountNav";
 

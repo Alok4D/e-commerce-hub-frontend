@@ -4,7 +4,7 @@ import { Check, ArrowRight, Truck, Package, Clock, MapPin } from "lucide-react";
 import { AnnouncementBar } from "../(landing)/_components/AnnouncementBar";
 import { StoreHeader } from "../(landing)/_components/StoreHeader";
 import { CategoryNav } from "../(landing)/_components/CategoryNav";
-import { StoreFooter } from "../(landing)/_components/StoreFooter";
+import { StoreFooter } from "../(landing)/_components/Footer";
 
 export default function OrderConfirmationPage() {
   const steps = [

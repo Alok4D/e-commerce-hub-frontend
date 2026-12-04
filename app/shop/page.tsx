@@ -7,7 +7,7 @@ import { Star, Plus, Check, SlidersHorizontal, ArrowUpDown } from "lucide-react"
 import { AnnouncementBar } from "../(landing)/_components/AnnouncementBar";
 import { StoreHeader } from "../(landing)/_components/StoreHeader";
 import { CategoryNav } from "../(landing)/_components/CategoryNav";
-import { StoreFooter } from "../(landing)/_components/StoreFooter";
+import { StoreFooter } from "../(landing)/_components/Footer";
 import { CartDrawer } from "../(landing)/_components/CartDrawer";
 import { useCart } from "@/lib/cart-context";
 import { MOCK_PRODUCTS } from "@/lib/mock-data";
@@ -331,11 +331,10 @@ export default function ShopPage() {
                         <button
                           type="button"
                           onClick={() => handleAdd(p)}
-                          className={`w-9 h-9 rounded-full flex items-center justify-center transition-colors cursor-pointer ${
-                            isAdded
+                          className={`w-9 h-9 rounded-full flex items-center justify-center transition-colors cursor-pointer ${isAdded
                               ? "bg-emerald-600 text-white"
                               : "bg-[#111111] hover:bg-neutral-800 text-white shadow-2xs"
-                          }`}
+                            }`}
                         >
                           {isAdded ? <Check className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
                         </button>

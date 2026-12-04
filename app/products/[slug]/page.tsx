@@ -18,7 +18,7 @@ import {
 import { AnnouncementBar } from "../../(landing)/_components/AnnouncementBar";
 import { StoreHeader } from "../../(landing)/_components/StoreHeader";
 import { CategoryNav } from "../../(landing)/_components/CategoryNav";
-import { StoreFooter } from "../../(landing)/_components/StoreFooter";
+import { StoreFooter } from "../../(landing)/_components/Footer";
 import { CartDrawer } from "../../(landing)/_components/CartDrawer";
 import { useCart } from "@/lib/cart-context";
 import { MOCK_PRODUCTS } from "@/lib/mock-data";
@@ -109,9 +109,8 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
                   key={i}
                   type="button"
                   onClick={() => setSelectedImg(i)}
-                  className={`relative w-20 h-20 rounded-xl overflow-hidden border transition-all cursor-pointer ${
-                    selectedImg === i ? "border-black ring-2 ring-black" : "border-neutral-200 hover:border-neutral-400"
-                  }`}
+                  className={`relative w-20 h-20 rounded-xl overflow-hidden border transition-all cursor-pointer ${selectedImg === i ? "border-black ring-2 ring-black" : "border-neutral-200 hover:border-neutral-400"
+                    }`}
                 >
                   <Image src={img} alt={`Thumb ${i}`} fill className="object-cover" />
                 </button>
@@ -173,11 +172,10 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
                     key={v.id}
                     type="button"
                     onClick={() => setSelectedVariant(v)}
-                    className={`px-3.5 py-2 rounded-lg border text-xs font-semibold transition-all cursor-pointer flex items-center gap-2 ${
-                      selectedVariant.id === v.id
+                    className={`px-3.5 py-2 rounded-lg border text-xs font-semibold transition-all cursor-pointer flex items-center gap-2 ${selectedVariant.id === v.id
                         ? "border-black bg-black text-white shadow-xs"
                         : "border-neutral-200 bg-white text-neutral-800 hover:border-neutral-400"
-                    }`}
+                      }`}
                   >
                     <span className={`w-3 h-3 rounded-full ${v.bg}`} />
                     <span>{v.name}</span>
@@ -227,11 +225,10 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
               <button
                 type="button"
                 onClick={handleAddToCart}
-                className={`flex-1 h-12 rounded-lg font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition-colors cursor-pointer shadow-sm ${
-                  isAdded
+                className={`flex-1 h-12 rounded-lg font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition-colors cursor-pointer shadow-sm ${isAdded
                     ? "bg-emerald-600 text-white"
                     : "bg-[#111111] hover:bg-neutral-800 text-white"
-                }`}
+                  }`}
               >
                 {isAdded ? (
                   <>
@@ -279,33 +276,30 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
             <button
               type="button"
               onClick={() => setActiveTab("details")}
-              className={`pb-2 border-b-2 cursor-pointer transition-colors ${
-                activeTab === "details"
+              className={`pb-2 border-b-2 cursor-pointer transition-colors ${activeTab === "details"
                   ? "border-black text-black"
                   : "border-transparent text-neutral-500 hover:text-black"
-              }`}
+                }`}
             >
               Product details
             </button>
             <button
               type="button"
               onClick={() => setActiveTab("specs")}
-              className={`pb-2 border-b-2 cursor-pointer transition-colors ${
-                activeTab === "specs"
+              className={`pb-2 border-b-2 cursor-pointer transition-colors ${activeTab === "specs"
                   ? "border-black text-black"
                   : "border-transparent text-neutral-500 hover:text-black"
-              }`}
+                }`}
             >
               Specifications
             </button>
             <button
               type="button"
               onClick={() => setActiveTab("reviews")}
-              className={`pb-2 border-b-2 cursor-pointer transition-colors ${
-                activeTab === "reviews"
+              className={`pb-2 border-b-2 cursor-pointer transition-colors ${activeTab === "reviews"
                   ? "border-black text-black"
                   : "border-transparent text-neutral-500 hover:text-black"
-              }`}
+                }`}
             >
               Reviews (124)
             </button>

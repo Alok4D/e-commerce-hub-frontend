@@ -10,8 +10,9 @@ import { ShopByCategory } from "./_components/ShopByCategory";
 import { FreshFindsGrid } from "./_components/FreshFindsGrid";
 import { IncomingShipmentsBanner } from "./_components/IncomingShipmentsBanner";
 import { ValueProps } from "./_components/ValueProps";
-import { StoreFooter } from "./_components/StoreFooter";
 import { CartDrawer } from "./_components/CartDrawer";
+import Footer from "./_components/Footer";
+import NewsletterSupportSection from "./_components/NewsletterSupportSection";
 
 export default function LandingPage() {
   return (
@@ -43,8 +44,10 @@ export default function LandingPage() {
       {/* 9. Value Pillars (Why Nexora) */}
       <ValueProps />
 
+      <NewsletterSupportSection />
+
       {/* 10. Store Footer */}
-      <StoreFooter />
+      <Footer />
 
       {/* Cart Slide-Over Drawer */}
       <CartDrawer />

@@ -8,7 +8,7 @@ import { ArrowRight, CheckCircle2, ShieldCheck, Truck, CreditCard } from "lucide
 import { AnnouncementBar } from "../(landing)/_components/AnnouncementBar";
 import { StoreHeader } from "../(landing)/_components/StoreHeader";
 import { CategoryNav } from "../(landing)/_components/CategoryNav";
-import { StoreFooter } from "../(landing)/_components/StoreFooter";
+import { StoreFooter } from "../(landing)/_components/Footer";
 import { useCart } from "@/lib/cart-context";
 
 export default function CheckoutPage() {
@@ -186,11 +186,10 @@ export default function CheckoutPage() {
               <div className="space-y-3 text-xs">
                 {/* COD Option */}
                 <label
-                  className={`flex items-start gap-3 p-4 rounded-xl border transition-colors cursor-pointer ${
-                    paymentMethod === "COD"
+                  className={`flex items-start gap-3 p-4 rounded-xl border transition-colors cursor-pointer ${paymentMethod === "COD"
                       ? "border-neutral-900 bg-neutral-50/80 ring-1 ring-neutral-900"
                       : "border-neutral-200 hover:bg-neutral-50/50"
-                  }`}
+                    }`}
                 >
                   <input
                     type="radio"
@@ -209,11 +208,10 @@ export default function CheckoutPage() {
 
                 {/* bKash Option */}
                 <label
-                  className={`flex items-start gap-3 p-4 rounded-xl border transition-colors cursor-pointer ${
-                    paymentMethod === "BKASH"
+                  className={`flex items-start gap-3 p-4 rounded-xl border transition-colors cursor-pointer ${paymentMethod === "BKASH"
                       ? "border-neutral-900 bg-neutral-50/80 ring-1 ring-neutral-900"
                       : "border-neutral-200 hover:bg-neutral-50/50"
-                  }`}
+                    }`}
                 >
                   <input
                     type="radio"
@@ -232,11 +230,10 @@ export default function CheckoutPage() {
 
                 {/* Card Option */}
                 <label
-                  className={`flex items-start gap-3 p-4 rounded-xl border transition-colors cursor-pointer ${
-                    paymentMethod === "CARD"
+                  className={`flex items-start gap-3 p-4 rounded-xl border transition-colors cursor-pointer ${paymentMethod === "CARD"
                       ? "border-neutral-900 bg-neutral-50/80 ring-1 ring-neutral-900"
                       : "border-neutral-200 hover:bg-neutral-50/50"
-                  }`}
+                    }`}
                 >
                   <input
                     type="radio"

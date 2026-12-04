@@ -7,12 +7,12 @@ import { Plus, Minus, X, ArrowRight, Tag, ShieldCheck, ShoppingBag } from "lucid
 import { AnnouncementBar } from "../(landing)/_components/AnnouncementBar";
 import { StoreHeader } from "../(landing)/_components/StoreHeader";
 import { CategoryNav } from "../(landing)/_components/CategoryNav";
-import { StoreFooter } from "../(landing)/_components/StoreFooter";
+import { StoreFooter } from "../(landing)/_components/Footer";
 import { CartDrawer } from "../(landing)/_components/CartDrawer";
 import { useCart } from "@/lib/cart-context";
 
 export default function ShoppingCartPage() {
-  
+
   const { items, updateQuantity, removeFromCart, subtotal, totalCount } = useCart();
   const [promoCode, setPromoCode] = useState("WELCOME200");
   const [appliedDiscount, setAppliedDiscount] = useState(200);
